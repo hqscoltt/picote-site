@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picote — long videos into vertical clips</title>
+<meta name="description" content="Picote is a desktop app that turns long gaming videos and live streams into vertical clips with captions and publishes them to TikTok, YouTube Shorts and Instagram Reels.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><img src="icon-256.png" alt="Picote icon"><b>Picote</b>
+  <nav><a href="#how">How it works</a><a href="#tiktok">TikTok</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="pill">Desktop app for Windows</span>
+      <h1>Long videos in, vertical clips out.</h1>
+      <p>Picote finds the best moments of a long gaming video or live stream, cuts them into vertical clips with captions, and helps the creator publish them to TikTok, YouTube Shorts and Instagram Reels.</p>
+      <p><a href="#tiktok">How Picote uses TikTok &rarr;</a></p>
+    </div>
+    <img src="icon-1024.png" alt="Picote app icon">
+  </section>
+
+  <h2 id="how">How it works</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Open a video</h3><p>Paste a link or pick a file. Picote transcribes it on your computer and finds the strongest moments.</p></div>
+    <div class="card"><h3>2. Review the clips</h3><p>Each clip comes vertical (9:16), with captions, a title and a description. You can edit everything before anything is posted.</p></div>
+    <div class="card"><h3>3. Approve and schedule</h3><p>Approved clips go to a publishing queue. You choose the account, the time and the caption. Nothing is posted without your approval.</p></div>
+  </div>
+
+  <h2 id="tiktok">How Picote uses TikTok</h2>
+  <ol>
+    <li><b>Log in with TikTok (Login Kit).</b> In Picote &rsaquo; Settings &rsaquo; Accounts the creator clicks “Connect TikTok” and authorizes their own account. Picote reads only the basic profile (display name and avatar) to show which account is connected (<code>user.info.basic</code>).</li>
+    <li><b>Upload a clip (Content Posting API).</b> When the creator approves a clip in the queue, Picote uploads the video file to the creator's own TikTok account, either as a draft to finish in the TikTok app (<code>video.upload</code>) or as a post with the caption and privacy the creator selected (<code>video.publish</code>).</li>
+    <li><b>The creator stays in control.</b> Picote only posts to the account the creator connected, only clips the creator approved, and the creator can disconnect TikTok at any time.</li>
+  </ol>
+  <p>Picote is used by gaming creators to publish clips of their own streams and of streams whose authors authorized clipping.</p>
+</main>
+<footer><div class="wrap"><img src="icon-256.png" alt=""><span>&copy; 2026 Picote</span><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="https://github.com/hqscoltt/picote-site/issues">Contact</a></div></footer>
+</body>
+</html>

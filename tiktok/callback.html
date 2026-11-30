@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picote — connecting TikTok</title>
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap doc">
+  <h1>Connecting TikTok to Picote…</h1>
+  <p id="msg">Returning to the Picote app on this computer.</p>
+</main>
+<script>
+// TikTok devolve o login aqui; o Picote roda no proprio PC e recebe o codigo pelo endereco local.
+(function () {
+  var q = location.search || '';
+  var ports = [47391, 47392, 47393, 47394, 47395];
+  var p = new URLSearchParams(q);
+  if (!p.get('code') && !p.get('error')) { document.getElementById('msg').textContent = 'Nothing to do here. Open Picote and click “Connect TikTok”.'; return; }
+  var st = (p.get('state') || '').split('.');
+  var port = ports.indexOf(+st[0]) >= 0 ? +st[0] : ports[0];
+  location.replace('http://127.0.0.1:' + port + '/tiktok/callback' + q);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root { --bg: #0e0e0f; --card: #17171a; --line: #2a2a2e; --text: #f2f2f2; --muted: #a3a3a8; --accent: #ff5a1f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+header img { width: 36px; height: 36px; border-radius: 8px; }
+header b { font-size: 20px; }
+header nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+header nav a { color: var(--muted); text-decoration: none; }
+header nav a:hover { color: var(--text); }
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; padding: 64px 0 40px; }
+.hero h1 { font-size: 44px; line-height: 1.1; margin: 0 0 16px; }
+.hero p { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+.hero img { width: 100%; max-width: 320px; border-radius: 48px; justify-self: center; }
+.pill { display: inline-block; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); margin-bottom: 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 24px 0 48px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+h2 { font-size: 26px; margin: 40px 0 8px; }
+ol li { margin-bottom: 8px; }
+.doc { padding: 40px 0 60px; }
+.doc h1 { font-size: 34px; margin-bottom: 4px; }
+.doc .date { color: var(--muted); margin-top: 0; }
+.doc h2 { font-size: 20px; margin-top: 28px; }
+.doc p, .doc li { color: #d6d6da; }
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+footer img { width: 24px; height: 24px; border-radius: 6px; }
+@media (max-width: 720px) { .hero { grid-template-columns: 1fr; padding-top: 36px; } .hero h1 { font-size: 34px; } .hero img { max-width: 200px; } header nav { gap: 12px; } }
